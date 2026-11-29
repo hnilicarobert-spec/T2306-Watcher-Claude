@@ -1,15 +1,16 @@
 {
- "checked_at": "2026-11-29 08:37:39",
+ "checked_at": "2026-11-29 17:42:08",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 589,
-   "errors": []
+   "results": 588,
+   "errors": [],
+   "added": 2
   },
   "bazos_sk": {
    "results": 486,
    "errors": [],
-   "added": 2
+   "added": 1
   },
   "vinted_cz": {
    "results": 0,
@@ -22,10 +23,9 @@
    "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
   },
   "serpapi": {
-   "results": 28,
+   "results": 3,
    "errors": [],
-   "note": "Google Lens with T2306_grey_front.jpg",
-   "added": 2
+   "note": "searched: T2306 OR \"T 2306\" OR \"T-2306\" OR hreščák OR hrescak OR \"kodr…"
   }
  }
 }
