@@ -1,16 +1,16 @@
 {
- "checked_at": "2026-12-01 10:40:54",
+ "checked_at": "2026-12-02 08:49:14",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 588,
+   "results": 586,
    "errors": [],
-   "added": 4
+   "added": 6
   },
   "bazos_sk": {
-   "results": 487,
+   "results": 488,
    "errors": [],
-   "added": 1
+   "added": 2
   },
   "vinted_cz": {
    "results": 0,
@@ -23,9 +23,10 @@
    "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
   },
   "serpapi": {
-   "results": 4,
+   "results": 26,
    "errors": [],
-   "note": "searched: (kodreta OR \"viliam chlebo\" OR czechoslovakia) chrome chairs…"
+   "note": "Google Lens with IMG_3806.jpeg",
+   "added": 1
   }
  }
 }
