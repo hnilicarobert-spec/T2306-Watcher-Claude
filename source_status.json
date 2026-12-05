@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05 07:13:49",
+ "checked_at": "2026-12-05 17:03:51",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
@@ -9,7 +9,8 @@
   },
   "bazos_sk": {
    "results": 485,
-   "errors": []
+   "errors": [],
+   "added": 1
   },
   "vinted_cz": {
    "results": 0,
@@ -22,9 +23,9 @@
    "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
   },
   "serpapi": {
-   "results": 4,
+   "results": 27,
    "errors": [],
-   "note": "searched: (\"viliam chlebo\" OR kodreta) (\"dining chairs\" OR Esszimmerst…"
+   "note": "Google Lens with T2306_view3.jpg"
   }
  }
 }
