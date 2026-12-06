@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-06 07:02:52",
+ "checked_at": "2026-12-06 16:25:02",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 591,
+   "results": 590,
    "errors": [],
-   "added": 1
+   "added": 4
   },
   "bazos_sk": {
    "results": 488,
@@ -22,10 +22,9 @@
    "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
   },
   "serpapi": {
-   "results": 21,
+   "results": 0,
    "errors": [],
-   "note": "Google Lens with T2306_view5.jpg",
-   "added": 2
+   "note": "searched: (kodreta OR \"chromová židle\" OR \"chromované židle\" OR \"látko…"
   }
  }
 }

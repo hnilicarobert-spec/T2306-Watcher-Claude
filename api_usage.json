@@ -1,10 +1,10 @@
 {
  "2026-12": {
-  "serpapi": 10
+  "serpapi": 11
  },
  "state": {
-  "serpapi_last": 1796540551,
-  "serpapi_next": 303,
+  "serpapi_last": 1796574266,
+  "serpapi_next": 304,
   "lens_next": 115
  }
 }
