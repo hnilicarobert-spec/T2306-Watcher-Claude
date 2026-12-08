@@ -1,15 +1,16 @@
 {
- "checked_at": "2026-12-08 07:36:10",
+ "checked_at": "2026-12-08 20:17:17",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 591,
-   "errors": []
+   "results": 596,
+   "errors": [],
+   "added": 6
   },
   "bazos_sk": {
-   "results": 484,
+   "results": 490,
    "errors": [],
-   "added": 1
+   "added": 4
   },
   "vinted_cz": {
    "results": 0,
@@ -22,9 +23,9 @@
    "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
   },
   "serpapi": {
-   "results": 0,
+   "results": 26,
    "errors": [],
-   "note": "searched: (\"viliam chlebo\" OR kodreta) (\"dining chairs\" OR Esszimmerst…"
+   "note": "Google Lens with chair_ref_2.jpeg"
   }
  }
 }
