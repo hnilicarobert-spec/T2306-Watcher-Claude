@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-18 08:03:54",
+ "checked_at": "2026-12-18 14:58:40",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 587,
+   "results": 588,
    "errors": [],
    "added": 2
   },
@@ -13,18 +13,21 @@
   },
   "vinted_cz": {
    "results": 0,
-   "errors": [],
-   "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
+   "errors": [
+    "Vinted cz: no anonymous token (site may block this server)"
+   ]
   },
   "vinted_sk": {
    "results": 0,
-   "errors": [],
-   "note": "Vinted answered but with no items (response keys: items, pagination, search_tracking_params)"
+   "errors": [
+    "Vinted sk: no anonymous token (site may block this server)"
+   ]
   },
   "serpapi": {
-   "results": 2,
+   "results": 12,
    "errors": [],
-   "note": "searched: (kodreta OR \"chromová židle\" OR \"chromované židle\" OR \"látko…"
+   "note": "Google Lens with T2306_view6.jpg",
+   "added": 3
   }
  }
 }
