@@ -1,14 +1,13 @@
 {
- "checked_at": "2026-12-18 19:42:47",
+ "checked_at": "2026-12-18 23:34:55",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
    "results": 587,
-   "errors": [],
-   "added": 1
+   "errors": []
   },
   "bazos_sk": {
-   "results": 485,
+   "results": 487,
    "errors": []
   },
   "vinted_cz": {
@@ -20,18 +19,14 @@
   "vinted_sk": {
    "results": 0,
    "errors": [
-    "Vinted sk error for 'kodreta': 403 Client Error: Forbidden for url: https://api.vinted.sk/svc-catalogue/items?search_text=kodreta&order=newest_first&page=1&per_",
-    "Vinted sk error for 't2306': 403 Client Error: Forbidden for url: https://api.vinted.sk/svc-catalogue/items?search_text=t2306&order=newest_first&page=1&per_page",
-    "Vinted sk error for 'chrómová stolička': 403 Client Error: Forbidden for url: https://api.vinted.sk/svc-catalogue/items?search_text=chr%C3%B3mov%C3%A1+stoli%C4%",
-    "Vinted sk error for 'kovová stolička retro': 403 Client Error: Forbidden for url: https://api.vinted.sk/svc-catalogue/items?search_text=kovov%C3%A1+stoli%C4%8Dk",
-    "Vinted sk error for 'retro stolička chróm': 403 Client Error: Forbidden for url: https://api.vinted.sk/svc-catalogue/items?search_text=retro+stoli%C4%8Dka+chr%C",
-    "Vinted sk error for 'trubková stolička': 403 Client Error: Forbidden for url: https://api.vinted.sk/svc-catalogue/items?search_text=trubkov%C3%A1+stoli%C4%8Dka&"
+    "Vinted sk: no anonymous token (site may block this server)"
    ]
   },
   "serpapi": {
-   "results": 3,
+   "results": 30,
    "errors": [],
-   "note": "searched: T2306 OR \"T 2306\" OR \"T-2306\" OR hreščák OR hrescak OR \"kodr…"
+   "note": "Google Lens with T2306_view3.jpg",
+   "added": 2
   }
  }
 }
