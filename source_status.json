@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-20 07:54:53",
+ "checked_at": "2026-12-20 14:19:43",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 585,
+   "results": 584,
    "errors": []
   },
   "bazos_sk": {
-   "results": 485,
+   "results": 486,
    "errors": []
   },
   "vinted_cz": {
@@ -23,9 +23,9 @@
    ]
   },
   "serpapi": {
-   "results": 3,
+   "results": 24,
    "errors": [],
-   "note": "searched: T2306 OR \"T 2306\" OR \"T-2306\" OR hreščák OR hrescak OR \"kodr…"
+   "note": "Google Lens with chair_ref_2.jpeg"
   }
  }
 }
