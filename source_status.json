@@ -1,25 +1,21 @@
 {
- "checked_at": "2026-12-22 03:18:43",
+ "checked_at": "2026-12-22 11:21:03",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 582,
-   "errors": []
+   "results": 583,
+   "errors": [],
+   "added": 1
   },
   "bazos_sk": {
    "results": 483,
    "errors": [],
-   "added": 1
+   "added": 6
   },
   "vinted_cz": {
    "results": 0,
    "errors": [
-    "Vinted cz error for 'kodreta': 403 Client Error: Forbidden for url: https://api.vinted.cz/svc-catalogue/items?search_text=kodreta&order=newest_first&page=1&per_",
-    "Vinted cz error for 't2306': 403 Client Error: Forbidden for url: https://api.vinted.cz/svc-catalogue/items?search_text=t2306&order=newest_first&page=1&per_page",
-    "Vinted cz error for 'chromová židle': 403 Client Error: Forbidden for url: https://api.vinted.cz/svc-catalogue/items?search_text=chromov%C3%A1+%C5%BEidle&order=",
-    "Vinted cz error for 'trubková židle': 403 Client Error: Forbidden for url: https://api.vinted.cz/svc-catalogue/items?search_text=trubkov%C3%A1+%C5%BEidle&order=",
-    "Vinted cz error for 'kovová židle retro': 403 Client Error: Forbidden for url: https://api.vinted.cz/svc-catalogue/items?search_text=kovov%C3%A1+%C5%BEidle+retr",
-    "Vinted cz error for 'retro židle chrom': 403 Client Error: Forbidden for url: https://api.vinted.cz/svc-catalogue/items?search_text=retro+%C5%BEidle+chrom&order"
+    "Vinted cz: no anonymous token (site may block this server)"
    ]
   },
   "vinted_sk": {
@@ -29,9 +25,9 @@
    ]
   },
   "serpapi": {
-   "results": 23,
+   "results": 3,
    "errors": [],
-   "note": "Google Lens with T2306_view1.jpg"
+   "note": "searched: T2306 OR \"T 2306\" OR \"T-2306\" OR hreščák OR hrescak OR \"kodr…"
   }
  }
 }
