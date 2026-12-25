@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-24 21:59:25",
+ "checked_at": "2026-12-25 02:24:35",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 575,
+   "results": 572,
    "errors": []
   },
   "bazos_sk": {
-   "results": 479,
+   "results": 477,
    "errors": []
   },
   "vinted_cz": {
@@ -23,10 +23,9 @@
    ]
   },
   "serpapi": {
-   "results": 26,
+   "results": 1,
    "errors": [],
-   "note": "Google Lens with IMG_3806.jpeg",
-   "added": 4
+   "note": "searched: (\"viliam chlebo\" OR kodreta) (\"dining chairs\" OR Esszimmerst…"
   }
  }
 }
