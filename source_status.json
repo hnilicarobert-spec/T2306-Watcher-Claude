@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25 22:45:43",
+ "checked_at": "2026-12-26 02:56:57",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
@@ -23,10 +23,9 @@
    ]
   },
   "serpapi": {
-   "results": 19,
+   "results": 3,
    "errors": [],
-   "note": "Google Lens with T2306_view6.jpg",
-   "added": 2
+   "note": "searched: (kodreta OR \"chromová židle\" OR \"chromované židle\" OR \"látko…"
   }
  }
 }
