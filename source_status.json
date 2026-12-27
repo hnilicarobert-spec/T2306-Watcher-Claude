@@ -1,14 +1,13 @@
 {
- "checked_at": "2026-12-27 19:37:33",
+ "checked_at": "2026-12-27 23:43:22",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 574,
-   "errors": [],
-   "added": 2
+   "results": 575,
+   "errors": []
   },
   "bazos_sk": {
-   "results": 484,
+   "results": 485,
    "errors": []
   },
   "vinted_cz": {
@@ -24,9 +23,9 @@
    ]
   },
   "serpapi": {
-   "results": 25,
+   "results": 2,
    "errors": [],
-   "note": "Google Lens with T2306_view8.jpg"
+   "note": "searched: (kodreta OR \"chromová židle\" OR \"chromované židle\" OR \"látko…"
   }
  }
 }
