@@ -1,14 +1,15 @@
 {
- "checked_at": "2026-12-31 01:03:01",
+ "checked_at": "2026-12-31 07:57:58",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 584,
+   "results": 582,
    "errors": []
   },
   "bazos_sk": {
    "results": 492,
-   "errors": []
+   "errors": [],
+   "added": 1
   },
   "vinted_cz": {
    "results": 0,
@@ -23,9 +24,9 @@
    ]
   },
   "serpapi": {
-   "results": 0,
+   "results": 2,
    "errors": [],
-   "note": "searches every 3 hours — next in about 1 h 38 min"
+   "note": "searched: T2306 OR \"T 2306\" OR \"T-2306\" OR hreščák OR hrescak OR \"kodr…"
   }
  }
 }
