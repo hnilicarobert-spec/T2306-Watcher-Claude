@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-31 16:17:34",
+ "checked_at": "2026-12-31 22:39:37",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 583,
+   "results": 582,
    "errors": [],
-   "added": 1
+   "added": 2
   },
   "bazos_sk": {
    "results": 494,
@@ -25,9 +25,9 @@
    ]
   },
   "serpapi": {
-   "results": 30,
+   "results": 1,
    "errors": [],
-   "note": "Google Lens with T2306_grey_front.jpg"
+   "note": "searched: (\"viliam chlebo\" OR kodreta) (\"dining chairs\" OR Esszimmerst…"
   }
  }
 }
