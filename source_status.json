@@ -1,13 +1,14 @@
 {
- "checked_at": "2026-12-31 07:57:58",
+ "checked_at": "2026-12-31 16:17:34",
  "config_errors": [],
  "sources": {
   "bazos_cz": {
-   "results": 582,
-   "errors": []
+   "results": 583,
+   "errors": [],
+   "added": 1
   },
   "bazos_sk": {
-   "results": 492,
+   "results": 494,
    "errors": [],
    "added": 1
   },
@@ -24,9 +25,9 @@
    ]
   },
   "serpapi": {
-   "results": 2,
+   "results": 30,
    "errors": [],
-   "note": "searched: T2306 OR \"T 2306\" OR \"T-2306\" OR hreščák OR hrescak OR \"kodr…"
+   "note": "Google Lens with T2306_grey_front.jpg"
   }
  }
 }
